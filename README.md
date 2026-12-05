@@ -36,18 +36,20 @@ Mobile app hosting three hexagonal puzzle variants (**Hexa Lines**, **Hexa Merge
 
 ---
 
-#### E-Commerce Purchase Intent API · [Repository](https://github.com/aerolinko/Proyecto-IA-Compras)
-*University ML & Backend project, 2026*
+#### Hospital San Juan de Dios · Budgeting System
+*Java Developer · UCAB Community Service, 2026*
 
-Binary classification pipeline trained on 12,330 e-commerce browsing sessions (UCI Online Shoppers) to predict purchase intent in real time, exposed as a containerized REST API.
+Desktop budgeting application built for Hospital Pediátrico San Juan de Dios (Caracas) to standardize surgical and medical service quotes, patient records, and multi-version budget history.
 
-- **Model & Pipeline:** Python, TensorFlow/Keras, Keras Tuner (Hyperband), scikit-learn `ColumnTransformer`, `class_weight` balancing, and dynamic F1-Score threshold optimization
-- **Serving:** FastAPI, interactive Swagger UI (`/docs`), and Docker
+- **Architecture:** Layered Java 21 & JavaFX 21 desktop client decoupled through 14 repository interfaces, Spring dependency injection, and SOLID principles
+- **Data & Integrations:** PostgreSQL with stored procedures for atomic budget creation and renewal, automated BCV exchange-rate scraping, and JasperReports PDF generation
 
 <p>
-  <img src="https://raw.githubusercontent.com/aerolinko/Proyecto-IA-Compras/main/artifacts/curva_aprendizaje.png" width="49%" alt="Learning curve" />
-  <img src="https://raw.githubusercontent.com/aerolinko/Proyecto-IA-Compras/main/artifacts/matriz_confusion.png" width="49%" alt="Confusion matrix" />
+  <img src="assets/hospital_budget.png" width="49%" alt="Hospital San Juan de Dios — New Budget screen (synthetic demo data)" />
+  <img src="assets/hospital_history.png" width="49%" alt="Hospital San Juan de Dios — Budget History screen (synthetic demo data)" />
 </p>
+
+<sub>*Screenshots use synthetic demo data.*</sub>
 
 ---
 
@@ -57,6 +59,7 @@ Binary classification pipeline trained on 12,330 e-commerce browsing sessions (U
 - **StayWise** *(Technical Lead & Backend)* — Full-Stack hotel booking and recommendation platform (Next.js, MongoDB) with a custom scoring engine driven by booking history and user preferences.
 - **[Tutoring System REST API](https://github.com/aerolinko/Sanchez-Fernandez-tep-sistema-de-tutorias)** — Modular NestJS, PostgreSQL & TypeORM API with DTO validation, custom decorators, AOP patterns, and role-based JWT auth.
 - **[ACAUCAB — Craft Beer Distributor](https://github.com/aerolinko/proyecto_db)** — 70+ table PostgreSQL database enforcing business rules via SQL triggers, constraints, and stored procedures, integrated with a Next.js web app.
+- **[E-Commerce Purchase Intent API](https://github.com/aerolinko/Proyecto-IA-Compras)** — TensorFlow/Keras (Hyperband) binary classification pipeline trained on 12,330 sessions, served via FastAPI and Docker.
 
 ---
 
